@@ -18,3 +18,4 @@ while True:
          print("This message is likely to be **SPAM** !! ")
     else:
          print("The message seems to be **NOT SPAM**")
+deploy
