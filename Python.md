@@ -1,5 +1,8 @@
 # Spam-detector.App
 An app made by Gargi and Rakvinder to check if the message received by you is a spam message or not. This app is a spam classifier.
+pip.streamlit
+import streamlit as st
+
 s=("win","free","prize","money","lottery","click","buy now","urgent","cash","offer")
 print("Welcome to spam message classifier !")
 print("Type your message below to check if it's spam or not")
@@ -18,4 +21,4 @@ while True:
          print("This message is likely to be **SPAM** !! ")
     else:
          print("The message seems to be **NOT SPAM**")
-deploy
+python-dotenv
